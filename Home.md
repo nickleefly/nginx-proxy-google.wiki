@@ -10,3 +10,7 @@ Welcome to the nginx-proxy-google wiki!
 ```bash
 docker -it --rm image-id bash
 ```
+
+```
+sudo netstat -pna | grep 443
+```
